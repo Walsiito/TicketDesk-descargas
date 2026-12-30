@@ -29,6 +29,8 @@ Tu inventario de entradas en un solo panel: qué tienes, cuánto te costó, a cu
 
 ## Actualizar
 
-Cuando haya una versión nueva te saldrá un aviso arriba, dentro de la app. Pulsa **Actualizar**: se descarga, TicketDesk se cierra y se vuelve a abrir solo. Tus datos no se tocan.
+Se actualiza solo. Cuando hay una versión nueva, la descarga mientras lo usas y la pone al cerrar la app: la próxima vez que lo abras ya es la nueva. Tus datos no se tocan.
 
-Si tienes la 1.2.2 o una anterior, esta vez hazlo a mano: cierra TicketDesk, descarga el nuevo `TicketDesk.exe` y ponlo en lugar del viejo.
+Si la quieres en el momento, pulsa **Actualizar** en el aviso que sale arriba: se cierra y se vuelve a abrir solo.
+
+Si tienes la 1.3.0, pulsa **Actualizar** esta vez; desde la 1.3.1 ya va solo. Si tienes la 1.2.2 o una anterior, hazlo una vez a mano: cierra TicketDesk, descarga el nuevo `TicketDesk.exe` y ponlo en lugar del viejo.
